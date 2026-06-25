@@ -1,0 +1,46 @@
+{
+  "target": "rent_1br_city_center_eur",
+  "features": [
+    "year",
+    "city",
+    "region_comunidad",
+    "city_tier",
+    "population_approx",
+    "avg_salary_gross_eur_monthly",
+    "median_salary_gross_eur_monthly",
+    "net_salary_eur_monthly",
+    "national_avg_gross_eur_monthly",
+    "national_smi_monthly_eur",
+    "salary_to_national_ratio",
+    "cpi_annual_pct"
+  ],
+  "best_model": "RandomForest",
+  "train_years": "2010-2021",
+  "test_years": "2022-2024",
+  "metrics": [
+    {
+      "model": "LinearRegression",
+      "MAE": 172.45,
+      "RMSE": 201.84,
+      "R2": -0.2208
+    },
+    {
+      "model": "Ridge",
+      "MAE": 105.56,
+      "RMSE": 122.51,
+      "R2": 0.5503
+    },
+    {
+      "model": "RandomForest",
+      "MAE": 91.29,
+      "RMSE": 101.53,
+      "R2": 0.6911
+    },
+    {
+      "model": "GradientBoosting",
+      "MAE": 92.37,
+      "RMSE": 101.95,
+      "R2": 0.6885
+    }
+  ]
+}
